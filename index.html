@@ -3,13 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Dirección IP</title>
+    <title>Mi Geolocalización</title>
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
     <div class="card">
-        <h1>Tu Dirección IP Pública es:</h1>
-        <p id="ip-display">Cargando...</p>
+        <h1>Tu Información de Red</h1>
+        
+        <div class="info-group">
+            <span>Dirección IP:</span>
+            <span class="highlight" id="ip-display">Cargando...</span>
+        </div>
+
+        <div class="info-group">
+            <span>Latitud:</span>
+            <span class="highlight" id="latitude-display">Cargando...</span>
+        </div>
+
+        <div class="info-group">
+            <span>Longitud:</span>
+            <span class="highlight" id="longitude-display">Cargando...</span>
+        </div>
     </div>
 
     <script src="assets/js/app.js"></script>
