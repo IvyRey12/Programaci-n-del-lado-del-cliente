@@ -1,61 +1,15 @@
-/* Reseteo básico */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* Fondo degradado suave */
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); /* Cambié un poco los colores para variar */
-    color: #333;
-}
-
-/* Estilos de la tarjeta */
+/* Efecto suave al pasar el ratón por encima de las tarjetas */
 .card {
-    background-color: white;
-    padding: 40px;
-    border-radius: 15px;
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-    width: 90%;
-    max-width: 450px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
 }
 
-/* Título de la tarjeta */
-h1 {
-    font-size: 1.6rem;
-    color: #222;
-    margin-bottom: 25px;
-    text-align: center;
-    border-bottom: 2px solid #f0f0f0;
-    padding-bottom: 10px;
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
 }
 
-/* Filas de información */
-.info-group {
-    display: flex;
-    justify-content: space-between; /* Separa la etiqueta del valor */
-    align-items: center;
-    margin-bottom: 15px;
-    font-size: 1.1rem;
-    padding: 10px;
-    background-color: #f9f9fc;
-    border-radius: 8px;
-}
-
-/* Nombre de la etiqueta (ej. "Ciudad:") */
-.info-group span:first-child {
-    font-weight: 600;
-    color: #555;
-}
-
-/* El valor que obtenemos de la API */
-.highlight {
-    font-weight: bold;
-    color: #007bb5;
+/* Forzar que textos muy largos (como el User-Agent) no rompan el diseño */
+.text-break {
+    word-break: break-word;
 }
